@@ -13,4 +13,4 @@ I break AI systems so you can build them more safely - jailbreaks, prompt inject
 
 ## Research
 - [Frost_Illiashenko_Schreuders_DESSERT2026_IEEE_artifacts](https://github.com/FR05TBYTEX/Frost_Illiashenko_Schreuders_DESSERT2026_IEEE_artifacts) - MSc dissertation artifacts (universal & transferable jailbreaks)
-- [fr05tbyte.com](https://fr05tbyte.com) - My reesarch blog with rticles on AI + cybersecurity
+- [fr05tbyte.com](https://fr05tbyte.com) - My research blog with articles on AI + cybersecurity (theoretical and practical)
